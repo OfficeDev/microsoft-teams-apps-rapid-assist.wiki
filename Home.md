@@ -12,7 +12,7 @@ The following images show examples of the user interface of the app:
 [[/Images/EndUserHome.png|End user home screen]]
 
  
-[[/Images/DiscoEndUserJoinMeetingSuccesserTab.png|End user connect now]]
+[[/Images/EndUserJoinMeetingSuccess.png|End user connect now]]
 
 
 The following images show examples of the expert interface of the app:
