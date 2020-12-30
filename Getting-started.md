@@ -80,7 +80,7 @@ Please refer below steps if there is a need to remove "Search on common topics" 
 
 4. On the app **Onstart** method, Remove object with Id equals to 0 from **colSetting** collection formula. 
 
-[[/Images/removeFAQExpert.png|GettingStarted]]
+[[/Images/removeFAQExpert.PNG|GettingStarted]]
 
 5. Save the app and publish it. 
 
@@ -93,7 +93,7 @@ Please refer below steps if there is a need to remove "Search on common topics" 
 
 4. On the app **Onstart** method, Remove object with Id equals to 1 from **colNav** collection formula.
 
-[[/Images/removeFAQEndUser.png|GettingStarted]]
+[[/Images/removeFAQEndUser.PNG|GettingStarted]]
 
 5. Save the app and publish it. 
 
@@ -163,7 +163,7 @@ Some of the translations might not be accurate, as they have been generated usin
 4. Select the component label for which needs to be updated.
 
   
-[[/Images/RapidAssistlocalisation.png|GettingStarted]]
+[[/Images/RapidAssistlocalisation.PNG|GettingStarted]]
  
 
 5. In the image above lblUserDescription been selected.
@@ -174,7 +174,7 @@ Some of the translations might not be accurate, as they have been generated usin
 
 8. Update the column value for your locale row.
 
-[[/Images/RapidAssistExcelTranslation.png|GettingStarted]]
+[[/Images/RapidAssistExcelTranslation.PNG|GettingStarted]]
 
 9. Save the file.
 
@@ -184,13 +184,13 @@ Some of the translations might not be accurate, as they have been generated usin
 
 12. In the data source section search for excel and select Import from Excel.
 
-[[/Images/RapidAssistlocalisation2.png|GettingStarted]]
+[[/Images/RapidAssistlocalisation2.PNG|GettingStarted]]
 
 13. Browse and select the excel file you modified.
 
 14. Once selected, you will be asked to select the table to import the data from.
 
-[[/Images/RapidAssistlocalisation1.png|GettingStarted]]
+[[/Images/RapidAssistlocalisation1.PNG|GettingStarted]]
  
 
 15. Select colTranslation
@@ -207,7 +207,7 @@ Some of the translations might not be accurate, as they have been generated usin
 19. Click Run on Start to run formulas on App Start and load the labels.
 
   
-[[/Images/RapidAssistlocalisation5.png|GettingStarted]]
+[[/Images/RapidAssistlocalisation5.PNG|GettingStarted]]
 
 20. Save and Publish
 
@@ -266,7 +266,7 @@ elipi
 9. Restart the browser. It should now be translated to the selected language.
 
   
-[[/Images/RapidAssistTeamlocalisation.png|GettingStarted]]
+[[/Images/RapidAssistTeamlocalisation.PNG|GettingStarted]]
 
 
   
@@ -281,7 +281,7 @@ To test app translations within Microsoft Teams client app:
 
 1. Click on your photo on the top right of the Teams application and click settings.
 
-  [[/Images/TeamsApplanguage1.png|GettingStarted]]
+  [[/Images/TeamsApplanguage1.PNG|GettingStarted]]
 
   
 
@@ -290,11 +290,11 @@ To test app translations within Microsoft Teams client app:
 3. Click Save and Restart.
 
   
- [[/Images/TeamsApplanguage.png|GettingStarted]]
+ [[/Images/TeamsApplanguage.PNG|GettingStarted]]
 
 
 
 4. The App will load in the language selected.
 
   
- [[/Images/TeamsApplanguage2.png|GettingStarted]]
+ [[/Images/TeamsApplanguage2.PNG|GettingStarted]]
