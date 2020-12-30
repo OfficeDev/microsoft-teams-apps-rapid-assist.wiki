@@ -40,7 +40,7 @@ To begin, you will need:
 
 - Enter name and description for your site. Set Privacy settings to Public so that everyone in the company can get the necessary information.
   
-  [[/Images/RapidAssistTeamCreation2.png|Set teams setting]]	
+  [[/Images/RapidAssistTeamCreation2.PNG|Set teams setting]]	
 
 
 - Select 'Next'.
@@ -122,13 +122,13 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 - Then Select 'Test' on top right corner. Select 'Manually'. Click on 'Save&Test'.
 
 - Enter the URL of your SharePoint site created in step 1.
-[[/Images/RunFlow.png|Run flow]]
+[[/Images/RunFlow.PNG|Run flow]]
 
 
 - Select 'Save'
 
 - Once the flow is successful, You will get the below screen.  
-[[/Images/FlowRanSuccessfully.png|Success page]]
+[[/Images/FlowRanSuccessfully.PNG|Success page]]
 
 - Now, all the 4 SharePoint lists will be created.
 
@@ -178,16 +178,16 @@ Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps c
 
 * Click on the gear icon on top right and then click Site Contents.
 
-[[/Images/ClickOnSiteContents.png|ClickOnSiteContents]]
+[[/Images/ClickOnSiteContents.PNG|ClickOnSiteContents]]
 
 
 * Click Show Actions icon and then select Settings
 
-[[/Images/ClickOnSettings.png|ClickOnSettings]]
+[[/Images/ClickOnSettings.PNG|ClickOnSettings]]
 
 * In the Permissions and Management section, click Permissions for this List
 
-[[/Images/ClickOnPermissionsForList.png|ClickOnPermissionsForList]]
+[[/Images/ClickOnPermissionsForList.PNG|ClickOnPermissionsForList]]
 
 
 * On the top left corner Click Stop Inheriting Permissions.
@@ -198,11 +198,11 @@ Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps c
 
 * Select Edit User Permissions
 
-[[/Images/EditUserPermissions.png|EditUserPermissions]]
+[[/Images/EditUserPermissions.PNG|EditUserPermissions]]
 
 
 * Check Edit and check Read.
-[[/Images/GiveReadWritePermissions.png|GiveReadWritePermissions]]
+[[/Images/GiveReadWritePermissions.PNG|GiveReadWritePermissions]]
 
 
 * Click Ok.
@@ -242,10 +242,10 @@ Navigate to the OneDrive and upload the excel.
 
 - Change the file name with your uploaded excel file name under steps **Get tables** and **List rows present in a table**.
   
-[[/Images/ChangeExcelName.png|Change excel name]]
+[[/Images/ChangeExcelName.PNG|Change excel name]]
 
 
-[[/Images/ChangeExcelName2.png|Change excel name]]
+[[/Images/ChangeExcelName2.PNG|Change excel name]]
 
   
 
@@ -255,7 +255,7 @@ Navigate to the OneDrive and upload the excel.
 - In step **Create Item** select the List **RA_QnAPairs** from the drop down .
 
   
-[[/Images/SelectListName.png|Select list name]]
+[[/Images/SelectListName.PNG|Select list name]]
 
   
 
@@ -402,7 +402,7 @@ This step is to remove the existing data sources and add newly created data stor
 
 6. Once the app opens click on 2nd icon in left-hand pane and select App. Then change the highlighted part Team group id .
 
-  [[/Images/SetTeamId.png|Set Team Id]]
+  [[/Images/SetTeamId.PNG|Set Team Id]]
 
 
 
@@ -431,26 +431,26 @@ This step is to remove the existing data sources and add newly created data stor
 
 **[Note]** - Remove all the following lists (**RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests** and **RA_CategoryTeamMapping**) by clicking on '...' and then click on 'Remove'.
   
-[[/Images/RemoveOldDB.png|Delete lists]]
+[[/Images/RemoveOldDB.PNG|Delete lists]]
 
 
 9. In search bar, Search for SharePoint and select it.
 
- [[/Images/SearchSharepoint.png|Search sharepoint]] 
+ [[/Images/SearchSharepoint.PNG|Search sharepoint]] 
 
 
 10. Enter the newly created SharePoint URL in the pop-up window.
 
 11. Choose **RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests** and **RA_CategoryTeamMapping** lists and select connect.
   
-[[/Images/SelectLists.png|Connect new list]]
+[[/Images/SelectLists.PNG|Connect new list]]
 
 
   
 12. From the File menu (on the left edge), select Save, and then select **Publish**.
   
 
-13. Repeat all the above steps for removing sharepoint connections for the **Rapid Assist" app.
+13. Repeat all the above steps for removing SharePoint connections for the **Rapid Assist" app.
 
 ### Validate SendTeamsNotification flow
 
