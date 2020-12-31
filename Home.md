@@ -4,7 +4,7 @@ Across multiple businesses and organizations globally, customers expect quick re
 
 The solution is suite of **two**  **apps** - **Rapid Assist** app for field personnel, **Rapid Assist-Experts** app for Corporate liaisons, thereby servicing the needs of multiple personas.
 
-It is build using Power Apps, Power Automate and SharePoint Online with deep integrations with Microsoft Teams. The app allows customer facing associates to rapidly connect with the experts to get quick answers, search for information, follow up open requests and allows experts to receive notifications to quickly get on a call to help answer questions.
+It is built using Power Apps, Power Automate and SharePoint Online with deep integrations with Microsoft Teams. The app allows customer facing associates to rapidly connect with the experts to get quick answers, search for information, follow up open requests and allows experts to receive notifications to quickly get on a call to help answer questions.
 
 The following images show examples of the user interface of the app:
 

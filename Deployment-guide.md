@@ -6,7 +6,7 @@ To begin, you will need:
 
   
 
-- Microsoft 365 license (minimum E3,E5)
+- A Microsoft O365 subscription
 
 - Microsoft Teams instance
 
@@ -273,7 +273,8 @@ There will be two apps
 - Rapid Assist (for End users)
 - Rapid Assist - Experts (for Experts persona)
 
-###Modifying the PowerApps ZIP Package  
+
+### Modifying the PowerApps ZIP Package  
 
 To import apps, we would need to make few modifications as given in below steps.
 1. Navigate to your SharePoint site created in step 1, click on RA_Requests as shown below.
