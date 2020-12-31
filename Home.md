@@ -1,4 +1,4 @@
-## Rapid Assist App Template:
+## Rapid Assist App Template
 
 Across multiple businesses and organizations globally, customers expect quick resolution to service related issues and prompt assistance to any high priority queries or escalations they come across. In most of the cases, the field personnel are not equipped to provide prompt response to customer requests. The **Rapid Assist** app helps in overcoming such situations by enabling such customer facing associates to connect with corporate liaisons (SME) and get their queries resolved with a quick response time ensuring enhanced customer satisfaction and experience and as a result improve brand loyalty.
 
