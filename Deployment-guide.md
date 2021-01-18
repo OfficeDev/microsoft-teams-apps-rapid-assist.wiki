@@ -1,71 +1,38 @@
 ## Prerequisites
-
-  
-
 To begin, you will need:
-
-  
-
 - Office 365 Subscription
-
 - Microsoft Teams instance
-
 - Required permissions to create SharePoint Lists
-
 - A Copy of Rapid Assist App [Githubrepo](https://github.com/OfficeDev/microsoft-teams-apps-rapid-assist)
 
-  
-
 ## Step 1: Create SharePoint site
-
-  
-
 - Sign in to  [https://www.office.com/](https://www.office.com/), and then select SharePoint on left navigation bar. 
 - After navigating to SharePoint, click on '_+Create Site_' button at the top left corner of the page.
 
-  
 [[/Images/RapidAssistteamcreation1.png|Create SharePoint site]]	
 
-
-  
-
 - Select **Team Site.**
-
   
-  [[/Images/RapidAssistteamsitecreation.png|Create SharePoint site]]	
-
-
-
-  
+[[/Images/RapidAssistteamsitecreation.png|Create SharePoint site]]	
 
 - Enter name and description for your site. Set Privacy settings to Public so that everyone in the company can get the necessary information.
   
-  [[/Images/RapidAssistTeamCreation2.PNG|Set teams setting]]	
-
+[[/Images/RapidAssistTeamCreation2.PNG|Set teams setting]]	
 
 - Select 'Next'.
 - Add additional owners and members (optional).
-
 - Select 'Finish'.
-
 - Note down the SharePoint site url as it will be used in further steps.
-
-  
 
 ## Step 2: Create SharePoint Lists
 
 The app uses multiple lists to store its data. You can use the **SharepointListCreationFlow** Power Automate, available from the downloaded package, to automatically create these lists. This Power Automate creates the required lists and fields.
 
-
-
 ### Import SharepointListCreation Flow 
 
 - Sign in to Power Automate [Click Here](https://flow.microsoft.com/en-us/).
-
 - Select **My Flows** in the left panel.
-
 - Select 'Import'.
-
 - Upload **SharepointListCreationFlow.zip** from Flows folder in package provided.
 
 - The import package page will open.
@@ -73,7 +40,6 @@ The app uses multiple lists to store its data. You can use the **SharepointListC
 - Add a SharePoint connection for the new flow by selecting the 'Select during import' link.
 
  [[/Images/SPListcreationSelectDuringImport.png|SPList creation select suring import]]
-
 
 - If you need to create a new SharePoint connection, select **+Create new** in the **Import setup** pane.
 
@@ -85,7 +51,6 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 
 [[/Images/AddConnection.png|Create SharePoint list]]
 
-
 - Search for the SharePoint connector and click on +.
 
 - Choose "Connect directly (cloud-services)" to connect to SharePoint online.
@@ -93,7 +58,6 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 - Return to the tab where the flow is being imported and select the connection you just created.
 
 [[/Images/SelectImportedConnection.png|Create SharePoint list]]
-
 
 - Select 'Save'.
 
@@ -105,36 +69,35 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 
 [[/Images/OpenFlow.png|Open flow]]
    
-
 - Select 'Test' on top right corner.
 
--   If it shows "Your flow is disabled. You'll need to enable it before testing." as below.
+- If it shows "Your flow is disabled. You'll need to enable it before testing." as below.
     
-    [[/Images/EnableFlow.png|EnableFlow]]
+[[/Images/EnableFlow.png|EnableFlow]]
  
     -   Click on 'My Flows' in left panel.
     -   Click on "..." to the right of "SharepointListCreation" flow.
     -   Click on 'Turn On'.
-
 
 - Once the flow is enabled, click on edit icon (or) click on "..." and select 'Edit'.
 
 - Then Select 'Test' on top right corner. Select 'Manually'. Click on 'Save&Test'.
 
 - Enter the URL of your SharePoint site created in step 1.
-[[/Images/RunFlow.PNG|Run flow]]
 
+[[/Images/RunFlow.PNG|Run flow]]
 
 - Select 'Save'
 
 - Once the flow is successful, You will get the below screen.  
+
 [[/Images/FlowRanSuccessfully.PNG|Success page]]
 
 - Now, all the 5 SharePoint lists will be created.
 
 - Return to the SharePoint site you specified above and verify below Sharepoint lists are created by clicking on the gear icon in the top right, then Site Contents.
-[[/Images/SiteContents.png|Site Contents]]
 
+[[/Images/SiteContents.png|Site Contents]]
 
 - You should see the following Document Library and Lists created. Please check if there are 5 SharePoint Lists created (as shown in below screenshot).
 
@@ -142,13 +105,11 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 
 - This flow also indexes 'Category' column in 'RA_Requests' list, to support filtering/ searching in large datasets.
   
-
 ### SharePoint Security
 
 SharePoint Lists should be configured using principal of least privilege. This is to ensure that the users are only given privileges that they require for seamlessly using the Apps in an intended way.
   
 Refer to the permission matrix below to ensure users have right level of access to the SharePoint Lists.
-
 
 | LISTS | END USERS | EXPERTS 
 |------------------------|------------|------------|
@@ -157,8 +118,6 @@ Refer to the permission matrix below to ensure users have right level of access 
 | RA_QnAPairs | Read | Read, Edit |
 | RA_Requests| Read,Edit | Read, Edit |
 | RA_TeamSettings | Read | Read, Edit |
-
-  
 
 In the above permissions matrix:
 
@@ -174,14 +133,11 @@ In the above permissions matrix:
 
 Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps can be followed for other lists to provide access as per the permission matrix above.
 
-  
-
 * Navigate to the SharePoint site.
 
 * Click on the gear icon on top right and then click Site Contents.
 
 [[/Images/ClickOnSiteContents.PNG|ClickOnSiteContents]]
-
 
 * Click Show Actions icon and then select Settings
 
@@ -190,7 +146,6 @@ Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps c
 * In the Permissions and Management section, click Permissions for this List
 
 [[/Images/ClickOnPermissionsForList.PNG|ClickOnPermissionsForList]]
-
 
 * On the top left corner Click Stop Inheriting Permissions.
 
@@ -202,10 +157,9 @@ Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps c
 
 [[/Images/EditUserPermissions.PNG|EditUserPermissions]]
 
-
 * Check Edit and check Read.
-[[/Images/GiveReadWritePermissions.PNG|GiveReadWritePermissions]]
 
+[[/Images/GiveReadWritePermissions.PNG|GiveReadWritePermissions]]
 
 * Click Ok.
 
@@ -215,59 +169,37 @@ Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps c
 
 - If site is configured as private, it is important that list permission matrix is followed.
 
-  
-
 ### Adding existing set of QnA Pairs to Sharepoint List (Optional) :
-
-  
 
 Follow this step if you have existing QnA Pairs and want to add them in the sharepoint list else go to step 3. However, Experts can configure QnA pairs through "Manage topics" under "Settings" feature from "Rapid Assist - Experts" app.
 
 - Create one excel file. Make sure that the excel file has 2 columns - "Questions" & "Answers". Add all existing set of questions and answers in this excel in their respective columns.
 
-  
-
 Navigate to the OneDrive and upload the excel.
-
-  
 
 - Navigate to the Power Automate [Click Here](https://flow.microsoft.com/en-us/). Select **My Flows** in the left panel, click on 'Import', Upload **DataInsertionFlow** from the package provided.
 
-
 - Click on **Save as a new flow**. Once imported, click on 'Edit'.
 
-  
-
 - Replace all the SharePoint URL field with Rapid Assist site URL .
-
-  
 
 - Change the file name with your uploaded excel file name under steps **Get tables** and **List rows present in a table**.
   
 [[/Images/ChangeExcelName.PNG|Change excel name]]
 
-
 [[/Images/ChangeExcelName2.PNG|Change excel name]]
 
-  
-
 - Select the appropriate table from the drop down under step **List rows present in a table**.
-
   
 - In step **Create Item** select the List **RA_QnAPairs** from the drop down .
-
   
 [[/Images/SelectListName.PNG|Select list name]]
-
-  
 
 - Click on **Test** icon in the right top corner and then select **Manually**. Click on **Save&Test**. 
 
 - A popup appears to enter the TeamSharePoint URL. Enter the Rapid Assist Team Site Url and then click on **RunFlow**, Now click on **Done**.
 
   - Once the flow is successful the required data will get stored in the above mentioned list.
-
-    
 
 ## Step 3: Import and Setup Rapid Assist Apps.
 
@@ -282,11 +214,9 @@ To import apps, we would need to make few modifications as given in below steps.
 
  [[/Images/SelectRARequests.png|SelectRARequests]]
 
-
 2. A new tab opens, Now click on gear Icon. Then select List Settings.
 
 [[/Images/SelectListSettings.png|SelectListSettings]]
-
 
   - Now copy the address URL, paste it in a notepad.
 
@@ -323,16 +253,13 @@ Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
 
 ### Import the app
   
-
 1. Navigate to the Power Apps platform ([https://make.powerapps.com/](https://make.powerapps.com/)).
 
 2. Click on **Apps** in the left side pane and click on **Import canvas app.**
 
 3. Import the **Rapid Assist.zip** in PowerApps folder from package.
-
   
 [[/Images/ImportPowerApps.png|ImportPowerApps]]
-
 
 4. You will be automatically redirected to the details page.
 
@@ -340,10 +267,10 @@ Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
 
 [[/Images/SelectSharePointImportPowerApps.png|SelectSharePointImportPowerApps]]
 
-
 6. If you do not find any existing connections, click on **Create new** button in the popup. The page will open in a new browser tab.
 
 7. Click on **Create a connection** button.
+
 [[/Images/AddConnection.png|Add Connection]]
 
 8. You will be able to see the list of available connections.
@@ -360,6 +287,7 @@ Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
 11. Navigate back to the **import package** tab. Once the connection is created, you will be able to see the connection in the import setup dialog.
 
 12. If you are not able to see the SharePoint connection, click on **Refresh List** button in the dialog.
+
 [[/Images/RefreshSharepointConnection.png|Hit Refresh For New Connection]]
 
 13. Click on the connection name to select it and then click on **Save**
@@ -378,9 +306,7 @@ Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
     - Click '+' for 'Microsoft Teams(Preview)'
     - Follow above steps(9-13)
   
-
 16. Click on the **Import** button at the bottom of the page which will import the app in your tenant.
-
   
 17. To import 'Rapid Assist - Experts' App.
   - Click on **Apps** in left pane.
@@ -393,7 +319,6 @@ Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
 
 This step is to remove the existing data sources and add newly created data stores.  
   
-
 1. After successful import. Go to ([https://make.powerapps.com/](https://make.powerapps.com/)).
 
 2. Now click on 'Apps' in the left panel. You will be able to see 'Rapid Assist - Experts', 'Rapid Assist' apps.
@@ -410,25 +335,20 @@ This step is to remove the existing data sources and add newly created data stor
 
 **[Note]** - Remove all the following lists (**RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests**,**RA_TeamSettings** and **RA_CategoryTeamMapping**) by clicking on '...' and then click on 'Remove'.
   
-[[/Images/RemoveOldDB.png|Delete lists]]
-
+[[/Images/RemoveOldDB.PNG|Delete lists]]
 
 8. In search bar, Search for SharePoint and select it.
 
- [[/Images/SearchSharepoint.png|Search sharepoint]] 
-
+ [[/Images/SearchSharepoint.PNG|Search SharePoint]] 
 
 9. Enter the newly created SharePoint URL in the pop-up window.
 
 10. Choose **RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests** ,**RA_TeamSettings**and **RA_CategoryTeamMapping** lists and select connect.
   
-[[/Images/SelectLists.png|Connect new list]]
-
-
+[[/Images/SelectLists.PNG|Connect new list]]
   
 11. From the File menu (on the left edge), select Save, and then select **Publish**.
   
-
 12. Repeat all the above steps for removing sharepoint connections for the **Rapid Assist" app.
 
 ### Validate SendTeamsNotification flow
@@ -445,7 +365,6 @@ Once the both apps are imported, Check of 'SendTeamsNotification' flow is import
 
 [[/Images/disabledFlow.png|disabledFlow]]
 
-
 5. Select '...'
 
 6. Select 'Edit'
@@ -453,11 +372,10 @@ Once the both apps are imported, Check of 'SendTeamsNotification' flow is import
 7. Make sure get item, update item, expert item steps are changed with new SharePoint site and lists.
 
 8. If not changes below values, to recently created site, Lists accordingly.
+
 [[/Images/SelectSiteListInFlow.png|SelectSiteListInFlow]]
 
-
 [[/Images/ExpertItem.png|ExpertItem]]
-
 
 9. In Convert to time zone step, change the Destination time zone value to Experts timezone.
 
@@ -465,33 +383,22 @@ Once the both apps are imported, Check of 'SendTeamsNotification' flow is import
 
 10. Select 'Save' on top right corner.
 
-
-  
-
 ## Step 5: Share Power App
 
 The admin would need to share the app to all individuals who will be using the app (this includes the expert and end users).
-
-  
 
 1. Open the PowerApps user interface ([https://make.powerapps.com/](https://make.powerapps.com/)).
 
 2. Go to the Apps menu in the left-hand side menu bar and you will be able to see the list of apps which have been imported.
 
 3. Click on the ellipses (3 dots) for your app, and click on **Share**.
-
   
 [[/Images/SharepowerApps.png|SharepowerApps]]
 
-
 4. Enter the users with whom you want to share the app, and click on **Share**.
-
   
 [[/Images/SharePowerAppsWithUser.png|SharePowerAppsWithUser]]
-
-
   
-
 ## Step 6: Download "Rapid Assist" and "Rapid Assist - experts" teams package
 
 Note - Repeat below steps for both the power apps.
@@ -499,13 +406,10 @@ Note - Repeat below steps for both the power apps.
 1. Navigate to Power Apps. ([https://make.powerapps.com/](https://make.powerapps.com/))
 
 2. Click on the ellipses (3 dots) for your app, and click on **Add to Teams**.
-
   
 [[/Images/AddToTeams.png|AddToTeams]]
 
-
 3. Click on "Download App" in the popup to download a zip package. This will download a zip file which can be uploaded to Microsoft Teams in the next step, so save the file to a location you can remember and easily access.
-
 
 ## Step 7: Deploying "Rapid Assist" app to Microsoft Teams
 
@@ -514,10 +418,8 @@ Note - Repeat below steps for both the power apps.
 2. Go to the apps menu on the left-hand side.
 
 3. Click on the option that reads: **Upload a custom app** at the bottom-left. If you don't see Upload a custom app option it may mean that this option is disabled for your organisation. Contact you team's administrator.
-
   
 [[/Images/UploadToContoso.png|UploadToContoso]]
-
 
 4. Click Upload for [Organisation Name] and upload the zip file for end-users (Rapid Assist) you downloaded from Power Apps in the prior step.
 
@@ -543,7 +445,6 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 
 [[/Images/AddToChannel.png|AddToChannel]]
 
-
 4. A new popup opens, Search for PowerApps and Select it.
 
 [[/Images/SearchForPowerApps.png|SearchForPowerApps]]
@@ -553,7 +454,6 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 6. Now Search for 'Rapid Assist - Experts' App and click on it.
 
 [[/Images/RapidAssistExpertsApp.png|RapidAssistExpertsApp]]
-
 
 7. Select 'Save'.
 
