@@ -12,10 +12,10 @@ The key features of "Rapid Assist-Experts" app include:
 
 	-  Navigate to Rapid Assist-Experts app.
 	-  Click on "Settings". This brings up "Settings" screen.
-	-  Click on "Manage categories" and then "+" icon to create new category. 
+	-  Click on "Manage categories" and then "Add category" button to create new category. 
 	-  Enter category name
 	-  Tag experts (used to @mention the experts when the notification is received in the channel for a support request)
-	-  Select channel where to post the notifications.
+	-  Select channel where to post the notifications. [Please note that in order to select channel, team should be configured under "Configure a team" option]
 
 [[/Images/ExpertCreateCategory.png|GettingStarted]]		
 
@@ -28,10 +28,14 @@ The key features of "Rapid Assist-Experts" app include:
 
 - End-users are required to select category in order to submit request and get connected with the expert. Please configure categories before end-users start using the app.
 
-2. **Manage Topics**- (Add, edit or delete topics) - Experts have the access to generate and share the resolution to a query by clicking on "+" icon.
+2. **Manage Topics**- (Add, edit or delete topics) - Experts have the access to generate and share the resolution to a query by clicking on "Add topic" button.
  To edit/delete topic, click on 3 dots(...).
 
-[[/Images/ExpertManageTopics.png|GettingStarted]]
+ [[/Images/ExpertManageTopics.png|GettingStarted]]
+
+3. **Configure a team** - Enables expert to select a team, from the dropdown, where all the request related notifications are sent. The experts will only be able to see the teams in the dropdown they are part of. This app supports single team of experts which can have different channels to manage escalations related to different categories. 
+This setting is required in order to select channel while adding new category.
+
 
 - **View requests**- Experts can view open requests and close them if the resolution is provided. 
 1. The older requests are displayed on top so that they are closed on priority. Ideally every request should be closed quickly so that there no stale requests.
@@ -43,7 +47,7 @@ The filter & search option comes handy when expert has to close the request by d
 
 [[/Images/ExpertViewRequests.png|GettingStarted]]
  
-- Experts will get notified in the channel when a meeting request is submitted. They can get into the call through "Join meeting" button. Experts can also reply to the message by providing an update that they are picking up the request before joining the meeting.
+- Experts will get notified in the channel when a meeting request is submitted. They can get into the call through "Join meeting" button. Experts can also reply to the message in case of multiple experts working for the same category by providing an update that they are picking up the request before joining the meeting.
 
 [[/Images/ExpertNotification.png|GettingStarted]]
 
@@ -55,7 +59,7 @@ The key features of **Rapid Assist** app include:
 - **Connect Now** - For any support that the customer services representative may need while responding to customer, the 'Connect Now' feature of the app helps in calling the experts and getting back to the customer with a prompt answer.
 When store associates click this option within the app (pinned in Teams), it would trigger a meeting on the backend and pass basic and/or desired data over. The request gets routed to the right expert channel based on the query category.​
 
-[[/Images/EndUserHome.png|GettingStarted]]
+[[/Images/EndUserHome.PNG|GettingStarted]]
 
 [[/Images/EndUserJoinMeetingSuccess.png|GettingStarted]]
  

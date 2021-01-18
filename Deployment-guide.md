@@ -6,13 +6,13 @@ To begin, you will need:
 
   
 
-- A Microsoft O365 subscription
+- Office 365 Subscription
 
 - Microsoft Teams instance
 
 - Required permissions to create SharePoint Lists
 
-- A Copy of Rapid Assist App Github [repo](https://github.com/OfficeDev/microsoft-teams-apps-rapid-assist)
+- A Copy of Rapid Assist App [Githubrepo](https://github.com/OfficeDev/microsoft-teams-apps-rapid-assist)
 
   
 
@@ -130,16 +130,17 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 - Once the flow is successful, You will get the below screen.  
 [[/Images/FlowRanSuccessfully.PNG|Success page]]
 
-- Now, all the 4 SharePoint lists will be created.
+- Now, all the 5 SharePoint lists will be created.
 
 - Return to the SharePoint site you specified above and verify below Sharepoint lists are created by clicking on the gear icon in the top right, then Site Contents.
 [[/Images/SiteContents.png|Site Contents]]
 
 
-- You should see the following Document Library and Lists created. Please check if there are 4 SharePoint Lists created (as shown in below screenshot).
+- You should see the following Document Library and Lists created. Please check if there are 5 SharePoint Lists created (as shown in below screenshot).
 
 [[/Images/ListsCreated.png|Lists Created]]
 
+- This flow also indexes 'Category' column in 'RA_Requests' list, to support filtering/ searching in large datasets.
   
 
 ### SharePoint Security
@@ -155,6 +156,7 @@ Refer to the permission matrix below to ensure users have right level of access 
 | RA_CategoryTeamMapping| Read | Read, Edit |
 | RA_QnAPairs | Read | Read, Edit |
 | RA_Requests| Read,Edit | Read, Edit |
+| RA_TeamSettings | Read | Read, Edit |
 
   
 
@@ -162,7 +164,7 @@ In the above permissions matrix:
 
 * End users use the Rapid Assist App. They can create a teams meeting with the experts.
 
-* Experts are users who use the Rapid Assist Expert App. They are responsible to attend the teams meeting created by users and resolve their issue's.
+* Experts are users who use the Rapid Assist - Experts App. They are responsible to attend the teams meeting created by users and resolve their issue's.
 
 ***Note***
 
@@ -221,7 +223,7 @@ Steps below show how to set up permissions for the **RA_QnAPairs**. Same steps c
 
 Follow this step if you have existing QnA Pairs and want to add them in the sharepoint list else go to step 3. However, Experts can configure QnA pairs through "Manage topics" under "Settings" feature from "Rapid Assist - Experts" app.
 
-- Create one excel file. Make sure that the excel file has 2 columns - "Questions" & "Answer". Add all existing set of questions and answers in this excel in their respective columns.
+- Create one excel file. Make sure that the excel file has 2 columns - "Questions" & "Answers". Add all existing set of questions and answers in this excel in their respective columns.
 
   
 
@@ -272,7 +274,6 @@ Navigate to the OneDrive and upload the excel.
 There will be two apps
 - Rapid Assist (for End users)
 - Rapid Assist - Experts (for Experts persona)
-
 
 ### Modifying the PowerApps ZIP Package  
 
@@ -365,12 +366,14 @@ Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
 
 14. Follow the above steps for Office365 Group connection. 
     - Click on 'select during Import'
+    - Click on 'Create New'
     - Search for 'Office365 Groups'
     - Click '+' for 'Office365 Groups'
     - Follow above steps(9-13)
 
 15. Follow the above steps for Microsoft Teams connection. 
     - Click on 'select during Import'
+    - Click on 'Create New'
     - Search for 'Microsoft Teams'
     - Click '+' for 'Microsoft Teams(Preview)'
     - Follow above steps(9-13)
@@ -401,57 +404,32 @@ This step is to remove the existing data sources and add newly created data stor
 
 5. A popup will open asking for some permissions, select 'Allow'.
 
-6. Once the app opens click on 2nd icon in left-hand pane and select App. Then change the highlighted part Team group id .
+6. In the horizontal menu, click on **View** and select **Data sources**.
 
-  [[/Images/SetTeamId.PNG|Set Team Id]]
+7. Click the "..." to remove existing SharePoint Lists inside the app, because they don't point to your current SharePoint site.
 
-
-
-**Note**- To get the Team groupid follow the below steps  
-
-- Open Teams desktop app or open [https://teams.microsoft.com/go#](https://teams.microsoft.com/go#)
+**[Note]** - Remove all the following lists (**RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests**,**RA_TeamSettings** and **RA_CategoryTeamMapping**) by clicking on '...' and then click on 'Remove'.
   
-- Click on the **Teams** tab in the left menu bar.
+[[/Images/RemoveOldDB.png|Delete lists]]
+
+
+8. In search bar, Search for SharePoint and select it.
+
+ [[/Images/SearchSharepoint.png|Search sharepoint]] 
+
+
+9. Enter the newly created SharePoint URL in the pop-up window.
+
+10. Choose **RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests** ,**RA_TeamSettings**and **RA_CategoryTeamMapping** lists and select connect.
   
-- Next to the team name, click on the "..." and select "Get link to team".
-  
-- Click on "Copy" to copy the link to clipboard.
-
-  [[/Images/copyLink.png|copyLink]]
-
-
-- Get the groupID query string value as shown below:
-
-[[/Images/groupId.png|groupId]]
-   
-  
-
-7. In the horizontal menu, click on **View** and select **Data sources**.
-
-8. Click the "..." to remove existing SharePoint Lists inside the app, because they don't point to your current SharePoint site.
-
-**[Note]** - Remove all the following lists (**RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests** and **RA_CategoryTeamMapping**) by clicking on '...' and then click on 'Remove'.
-  
-[[/Images/RemoveOldDB.PNG|Delete lists]]
-
-
-9. In search bar, Search for SharePoint and select it.
-
- [[/Images/SearchSharepoint.PNG|Search sharepoint]] 
-
-
-10. Enter the newly created SharePoint URL in the pop-up window.
-
-11. Choose **RA_Category**, **RA_CategoryTeamMapping**, **RA_Requests** and **RA_CategoryTeamMapping** lists and select connect.
-  
-[[/Images/SelectLists.PNG|Connect new list]]
+[[/Images/SelectLists.png|Connect new list]]
 
 
   
-12. From the File menu (on the left edge), select Save, and then select **Publish**.
+11. From the File menu (on the left edge), select Save, and then select **Publish**.
   
 
-13. Repeat all the above steps for removing SharePoint connections for the **Rapid Assist" app.
+12. Repeat all the above steps for removing sharepoint connections for the **Rapid Assist" app.
 
 ### Validate SendTeamsNotification flow
 
@@ -580,3 +558,18 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 7. Select 'Save'.
 
 8. Now you will be able to see your app added as tab, You are all set to go!
+
+## Step 9 : Configure Experts Team
+
+Before using the application expert team needs to be configured in the app. This is required in order to receive notification in the channels mapped with request category.
+
+  **Note:** We are considering only one expert team for managing all escalations. Please add channels under this team to manage requests.
+
+Follow the below steps to configure expert team from the **Rapid Assist - Experts** app.
+
+1. Open **Rapid Assist - Experts** app from experts team.
+2. Click on **Settings**.
+3. Click on **Manage a team**.
+4. Select a team from dropdown and click on **Save**.
+
+Now you are all set to use the app.

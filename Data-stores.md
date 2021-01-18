@@ -44,6 +44,13 @@ The app uses the following data stores:
 |Question|Multiple lines of text|Assosciated question.|
 |Status| Single line of text |Status of open requests created by users like whether it is open or closed.|
 
+5. **RA_TeamSettings**- Used to store experts team id.
+
+| Name of Column | Type | Comment |
+|--|--|--|
+|Title |Single line of text |It stores Experts team name.|
+|TeamId |Single line of text | Unique group ID.|
+
 
 # Office 365 Users
 
