@@ -59,7 +59,7 @@ The key features of **Rapid Assist** app include:
 - **Connect Now** - For any support that the customer services representative may need while responding to customer, the 'Connect Now' feature of the app helps in calling the experts and getting back to the customer with a prompt answer.
 When store associates click this option within the app (pinned in Teams), it would trigger a meeting on the backend and pass basic and/or desired data over. The request gets routed to the right expert channel based on the query category.​
 
-[[/Images/EndUserHome.PNG|GettingStarted]]
+[[/Images/EndUserHome.png|GettingStarted]]
 
 [[/Images/EndUserJoinMeetingSuccess.png|GettingStarted]]
  
