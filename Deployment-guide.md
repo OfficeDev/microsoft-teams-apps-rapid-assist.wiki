@@ -3,7 +3,7 @@ To begin, you will need:
 - Office 365 Subscription
 - Microsoft Teams instance
 - Required permissions to create SharePoint Lists
-- A Copy of Rapid Assist App [Githubrepo](https://github.com/OfficeDev/microsoft-teams-apps-rapid-assist)
+- A copy of Rapid Assist app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-rapid-assist/archive/main.zip)
 
 ## Step 1: Create SharePoint site
 - Sign in to  [https://www.office.com/](https://www.office.com/), and then select SharePoint on left navigation bar. 
