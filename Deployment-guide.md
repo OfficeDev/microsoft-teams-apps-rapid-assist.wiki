@@ -3,6 +3,7 @@ To begin, you will need:
 - Office 365 Subscription
 - Microsoft Teams instance
 - Required permissions to create SharePoint Lists
+- App installer should be a member of expert team
 - A copy of Rapid Assist app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-rapid-assist/archive/main.zip)
 
 ## Step 1: Create SharePoint site
@@ -231,24 +232,16 @@ To import apps, we would need to make few modifications as given in below steps.
 3. Navigate to path '\Power Apps\Rapid Assist.zip\Microsoft.Flow\flows\{File Folder}' in the downloaded package and open 'definition.json' in a text/code editor.
 Note : DONOT unzip, modify the files and rezip the 'Rapid Assist.zip' package .
 
-    a. copy all the code from 'definition.json' and paste in a new file in Code Editor.
-
-    b. Find and replace all instances of “RapidAssistSiteUrl”  with the URL of your SharePoint site. (Note - There will be three occureneces to replace for site url).
-
-    c. Find and replace all instances of “RA_RequestListId” with the GUID from step 2b (RA_Requests List Id) above. (Note - There will be two occurences for RA_RequestListId to replace).
-
-    d. Find and replace all instances of “RA_CategoryTeamMappingListId” with the GUID from step 2c (RA_CategoryTeamMapping List Id) above. (Note - There will be one occurence for RA_CategoryTeamMappingListId to replace).
-
-    e. Once all the above instances are replaced, save the new file as json with file name as **definition** and file type as **'json'** and save it on desktop (or any preferred location).
+	a. copy all the code from 'definition.json' and paste in a new file in Code Editor.
+	b. Find and replace all instances of “RapidAssistSiteUrl” with the URL of your SharePoint site. (Note - There will be two occureneces to replace for site url).
+	c. Find and replace all instances of “RA_RequestListId” with the GUID from step 2b (RA_Requests List Id) above. (Note - There will be two occurences for RA_RequestListId to replace).
+	d. Once all the above instances are replaced, save the new file as json with file name as **definition** and file type as **'json'** and save it on desktop (or any preferred location).
     
     [[/Images/definitionFile.png|definitionFile]]    
 
-    f. Move the new file 'defintion.json' from Desktop to the original definition file location i.e. {\Power Apps\Rapid Assist\Microsoft.Flow\flows\{File Folder}\definition.json}
-
-    g. Overwrite the existing one by Selecting 'Copy and Replace'.
-
-    h. Open the file and ensure if all values are changed correctly.
-
+	e. Move the new file 'defintion.json' from Desktop to the original definition file location i.e. {\Power Apps\Rapid Assist\Microsoft.Flow\flows\{File Folder}\definition.json}
+	f. Overwrite the existing one by Selecting 'Copy and Replace'.
+	g. Open the file and ensure if all values are changed correctly.
     Note: Again, DO NOT try to extract and rezip. You must use this drag and drop method to maintain the integrity of the ZIP package.
 
 ### Import the app
@@ -369,21 +362,109 @@ Once the both apps are imported, Check of 'SendTeamsNotification' flow is import
 
 6. Select 'Edit'
 
-7. Make sure get item, update item, expert item steps are changed with new SharePoint site and lists.
+7. Make sure get item, update item steps are changed with new SharePoint site and lists.
 
 8. If not changes below values, to recently created site, Lists accordingly.
 
 [[/Images/SelectSiteListInFlow.png|SelectSiteListInFlow]]
 
-[[/Images/ExpertItem.png|ExpertItem]]
+9. Select 'Save' on top right corner.
+
+## Step 5: Import and Setup Send Teams Notification-2 Flow.
+
+### Modifying the SendTeamsNotification-2 ZIP Package
+
+Navigate to path '\Flows\SendTeamsNotification-2.zip\Microsoft.Flow\flows\{File Folder}' in the downloaded package and open 'definition.json' in a text/code editor.
+
+Note : DO NOT unzip, modify the files and rezip the 'SendTeamsNotification-2.zip' package.
+
+a. copy all the code from 'definition.json' and paste in a new file in Code Editor.
+
+b. Find and replace all instances of “RapidAssistSiteUrl” with the URL of your SharePoint site. (Note - There will be four occureneces to replace for site url).
+
+c. Find and replace all instances of “RA_RequestListId” with the GUID from step 2b (RA_Requests List Id) of Step 3 above. (Note - There will be one occurence for RA_RequestListId to replace).
+
+d. Find and replace all instances of “RA_CategoryTeamMappingListId” with the GUID from step 2c (RA_CategoryTeamMapping List Id) of Step 3 above. (Note - There will be three occurences for RA_CategoryTeamMappingListId to replace).
+
+e. Once all the above instances are replaced, save the new file as json with file name as **definition** and file type as **'json'** and save it on desktop (or any preferred location).
+
+f. Move the new file 'defintion.json' from Desktop to the original definition file location i.e. {\Flows\SendTeamsNotification-2.zip\Microsoft.Flow\flows\{File Folder}\definition.json}
+
+g. Overwrite the existing one by Selecting 'Copy and Replace'.
+
+h. Open the file and ensure if all values are changed correctly.
+
+Note: Again, DO NOT try to extract and rezip. You must use this drag and drop method to maintain the integrity of the ZIP package.
+
+### Import SharepointListCreation Flow
+
+- Sign in to Power Automate [Click Here](https://flow.microsoft.com/en-us/).
+
+- Select **My Flows** in the left panel.
+
+- Select 'Import'.
+
+- Upload **SendTeamsNotification-2.zip** from Flows folder in package provided.
+
+- The import package page will open.
+
+- Add a SharePoint connection for the new flow by selecting the 'Select during import' link.
+
+- If you need to create a new SharePoint connection, select **+Create new** in the **Import setup** pane.
+
+Note: a new tab/window will open to allow creating new connection keeping the existing tab open. Please do not close the existing tab.
+
+- Select 'New connection' on the command bar.
+
+- Search for the SharePoint connector and click on +.
+
+- Choose "Connect directly (cloud-services)" to connect to SharePoint online.
+
+- Return to the tab where the flow is being imported and select the connection you just created.
+
+- Select 'Save'.
+
+- Select 'Import'.
+
+***Note***
+
+- If you are getting below error while importing, Then click on "Save as a new flow" as below
+
+[[/Images/SendTeamsNotificationError1.png|SendTeamsNotificationError1]]
+
+- For any actions that have an orange triangle, open the action and set up a connection by clicking "Add new connection".
+
+### Validate SendTeamsNotification-2 flow
+
+Once the both apps are imported, Check of 'SendTeamsNotification-2' flow is imported and values are correct. To do that :
+
+1. Navigate to [https://www.flow.microsoft.com/](https://flow.microsoft.com/)
+
+2. Select 'My Flows'.
+
+3. You will be able to see 'SendTeamsNotification-2' flow.
+
+4. If your flow is disabled. Select '...'. Select 'Turn On'
+
+5. Select '...'
+
+6. Select 'Edit'
+
+7. Make sure When an item is created or modified,get items, get item, expert item steps are changed with new SharePoint site and lists.
+
+8. If not changes below values, to recently created site, Lists accordingly.
+
+[[/Images/SendTeamsNotification-2Validation1.png|SendTeamsNotification-2Validation1]]
+
+[[/Images/SendTeamsNotification-2Validation2.png|SendTeamsNotification-2Validation2]]  
 
 9. In Convert to time zone step, change the Destination time zone value to Experts timezone.
 
-[[/Images/ChangeTimeZone.png|ChangeTimeZone]]
+[[/Images/SendTeamsNotification-2Validation3.png|SendTeamsNotification-2Validation3]] 
 
 10. Select 'Save' on top right corner.
 
-## Step 5: Share Power App
+## Step 6: Share Power App
 
 The admin would need to share the app to all individuals who will be using the app (this includes the expert and end users).
 
@@ -399,7 +480,7 @@ The admin would need to share the app to all individuals who will be using the a
   
 [[/Images/SharePowerAppsWithUser.png|SharePowerAppsWithUser]]
   
-## Step 6: Download "Rapid Assist" and "Rapid Assist - experts" teams package
+## Step 7: Download "Rapid Assist" and "Rapid Assist - experts" teams package
 
 Note - Repeat below steps for both the power apps.
 
@@ -411,7 +492,7 @@ Note - Repeat below steps for both the power apps.
 
 3. Click on "Download App" in the popup to download a zip package. This will download a zip file which can be uploaded to Microsoft Teams in the next step, so save the file to a location you can remember and easily access.
 
-## Step 7: Deploying "Rapid Assist" app to Microsoft Teams
+## Step 8: Deploying "Rapid Assist" app to Microsoft Teams
 
 1. Open the Microsoft Teams desktop app, or web app by navigating to the link here. ([https://teams.microsoft.com](https://teams.microsoft.com/))
 
@@ -435,7 +516,7 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 
 - Once the app icon appears on your app bar, right click the icon and select "pin". The app icon will remain on your app bar to provide you easy access, even after you navigate away from the app.
 
-## Step 8: Deploying "Rapid Assist - Experts" app to Microsoft Teams
+## Step 9: Deploying "Rapid Assist - Experts" app to Microsoft Teams
 
 1. Open the Microsoft Teams desktop app, or web app by navigating to the link here. ([https://teams.microsoft.com](https://teams.microsoft.com/))
 
@@ -459,7 +540,7 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 
 8. Now you will be able to see your app added as tab, You are all set to go!
 
-## Step 9 : Configure Experts Team
+## Step 10: Configure Experts Team
 
 Before using the application expert team needs to be configured in the app. This is required in order to receive notification in the channels mapped with request category.
 
