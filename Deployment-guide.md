@@ -430,7 +430,7 @@ Note: a new tab/window will open to allow creating new connection keeping the ex
 
 - If you are getting below error while importing, Then click on "Save as a new flow" as below
 
-[[/Images/SendTeamsNotificationError1.png|SendTeamsNotificationError1]]
+[[/Images/SendTeamsNotificationError1.PNG|SendTeamsNotificationError1]]
 
 - For any actions that have an orange triangle, open the action and set up a connection by clicking "Add new connection".
 
@@ -454,13 +454,13 @@ Once the both apps are imported, Check of 'SendTeamsNotification-2' flow is impo
 
 8. If not changes below values, to recently created site, Lists accordingly.
 
-[[/Images/SendTeamsNotification-2Validation1.png|SendTeamsNotification-2Validation1]]
+[[/Images/SendTeamsNotification-2Validation1.PNG|SendTeamsNotification-2Validation1]]
 
-[[/Images/SendTeamsNotification-2Validation2.png|SendTeamsNotification-2Validation2]]  
+[[/Images/SendTeamsNotification-2Validation2.PNG|SendTeamsNotification-2Validation2]]  
 
 9. In Convert to time zone step, change the Destination time zone value to Experts timezone.
 
-[[/Images/SendTeamsNotification-2Validation3.png|SendTeamsNotification-2Validation3]] 
+[[/Images/SendTeamsNotification-2Validation3.PNG|SendTeamsNotification-2Validation3]] 
 
 10. Select 'Save' on top right corner.
 
